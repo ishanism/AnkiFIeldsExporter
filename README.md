@@ -1,0 +1,2 @@
+# AnkiFIeldsExporter
+Anki Fields Exporter.
